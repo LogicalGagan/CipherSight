@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets (large files)
+data/raw/real_packets.csv
+data/raw/synthetic_packets.csv
+data/processed/
+data/consolidated_traffic_data.csv
+
+# Saved models (binary files)
+models/*.pth
+models/*.joblib
+models/*.npy
+
+# Environment and IDEs
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+.gemini/
+.agents/
+.system_generated/
